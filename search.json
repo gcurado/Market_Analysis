@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "breadth.html",
+    "href": "breadth.html",
+    "title": "Market breadth",
+    "section": "",
+    "text": "Data up to 24 Dec 2026, last 10 years. Updated automatically every week. Use the 1y / 3y / 5y / 10y buttons to zoom.\nEach day: the share of the index’s current members whose close is a new 52-week high minus the share whose close is a new 52-week low. US broad is every US-listed stock above USD 300 m market cap, so it adds mid and small caps to the S&P 500 picture; Europe broad does the same for Europe: stocks above EUR 300 m on 17 main European exchanges, one line per company. Positive and rising means broad participation; new lows outnumbering new highs means weakness under the surface. The main signal is a divergence between the index and the High-Low line."
+  },
+  {
+    "objectID": "breadth.html#today-vs-the-past",
+    "href": "breadth.html#today-vs-the-past",
+    "title": "Market breadth",
+    "section": "Today vs the past",
+    "text": "Today vs the past\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIndex\nNew highs\nNew lows\nNet, 10-day avg\nDays in a row lows &gt; highs (longest)\nPercentile (data since)\nIndex, 3 months\nLine, 3 months (its 1-year avg pace)\nIndex from 52-week high\n\n\n\n\nS&P 500\n4.2%\n0.0%\n-0.4\n0 (18)\n11 (2015)\n-4.0%\n+117 (+216)\n-5.0%\n\n\nUS broad (small, mid, large)\n3.2%\n0.3%\n-1.3\n0 (32)\n15 (2015)\n-4.0%\n-47 (+185)\n-5.0%\n\n\nSTOXX Europe 600\n12.4%\n0.0%\n3.5\n0 (23)\n40 (2015)\n+2.9%\n+251 (+338)\n-1.1%\n\n\nEurope broad (small, mid, large)\n9.3%\n0.2%\n3.1\n0 (48)\n41 (2016)\n+2.9%\n+149 (+254)\n-1.1%"
+  },
+  {
+    "objectID": "breadth.html#sp-500",
+    "href": "breadth.html#sp-500",
+    "title": "Market breadth",
+    "section": "S&P 500",
+    "text": "S&P 500"
+  },
+  {
+    "objectID": "breadth.html#us-broad-small-mid-and-large-caps",
+    "href": "breadth.html#us-broad-small-mid-and-large-caps",
+    "title": "Market breadth",
+    "section": "US broad: small, mid and large caps",
+    "text": "US broad: small, mid and large caps\n\n\n                            \n                                            \n\n\nNet new highs today by size (by today’s market cap; large above USD 10 bn, mid USD 2-10 bn, small USD 0.3-2 bn): large +4.4, mid +2.6, small +2.0. 10-day averages: large +0.2, mid -1.7, small -1.9."
+  },
+  {
+    "objectID": "breadth.html#stoxx-europe-600",
+    "href": "breadth.html#stoxx-europe-600",
+    "title": "Market breadth",
+    "section": "STOXX Europe 600",
+    "text": "STOXX Europe 600"
+  },
+  {
+    "objectID": "breadth.html#europe-broad-small-mid-and-large-caps",
+    "href": "breadth.html#europe-broad-small-mid-and-large-caps",
+    "title": "Market breadth",
+    "section": "Europe broad: small, mid and large caps",
+    "text": "Europe broad: small, mid and large caps\n\n\n                            \n                                            \n\n\nNet new highs today by size (by today’s market cap; large above EUR 10 bn, mid EUR 2-10 bn, small EUR 0.3-2 bn): large +12.6, mid +10.0, small +7.3. 10-day averages: large +3.2, mid +4.1, small +2.4."
+  },
+  {
+    "objectID": "breadth.html#how-to-read-it-and-its-limits",
+    "href": "breadth.html#how-to-read-it-and-its-limits",
+    "title": "Market breadth",
+    "section": "How to read it, and its limits",
+    "text": "How to read it, and its limits\n\nDivergence is the signal. The index at or near a record while few members (under about 5%) make new highs means a few large names carry it. The line rising while the index falls means the damage sits in a few large names.\nClosing prices. A new high or low counts only when the stock closes there, not when it touches it during the day (reversal days inflate intraday counts).\nDays in a row with more lows than highs is a simple alarm in the style of Hi Mount Research; one good day resets it.\nToday’s members only. Stocks that left the index are missing (for the broad lists: stocks that fell below USD / EUR 300 m or were delisted), so past readings run high and the line drifts up over time. Read the line’s slope against its usual pace, not its level.\nEurope broad is built from Yahoo’s screener. Foreign second listings, LSE international lines and investment trusts are filtered out by rules, so a few stragglers may remain. Each stock is measured in its own currency.\nA 52-week window lags. Readings jump when a crash from a year earlier drops out of the window.\nContext, not a signal to trade. Breadth can diverge from the index for months. Prices from Yahoo Finance; not financial advice."
+  },
+  {
+    "objectID": "sector-rotation.html",
+    "href": "sector-rotation.html",
+    "title": "Sectors vs the S&P 500",
+    "section": "",
+    "text": "Month-ends from 1999 (US) and mid-2002 (Europe) to Nov 2026. US funds and the S&P 500 in dollars, European funds in euros, so the exchange rate is in no comparison. Rules: at most 25% per sector per market (EU banks, insurance and financial services share one 25%), positions 5-25%, buy and hold inside each window. Updated when the study is rerun."
+  },
+  {
+    "objectID": "sector-rotation.html#how-much-could-sector-choice-add",
+    "href": "sector-rotation.html#how-much-could-sector-choice-add",
+    "title": "Sectors vs the S&P 500",
+    "section": "How much could sector choice add?",
+    "text": "How much could sector choice add?\nThe best mix of sectors with hindsight, per holding period, against the S&P 500 (annualised). This is the prize available, not a strategy.\n\n\n\n\n\n\n\n\n\n\nHold (years)\nWindows\nBest mix vs S&P, median %/yr\nBad case (p10) %/yr\nEqual mix of all sectors %/yr\n\n\n\n\n1\n323\n16.5\n7.3\n-2.2\n\n\n2\n311\n9.9\n4.7\n-1.8\n\n\n3\n299\n7.6\n3.7\n-1.7\n\n\n5\n275\n5.9\n2.4\n-1.9\n\n\n10\n215\n3\n1.8\n-2.1"
+  },
+  {
+    "objectID": "sector-rotation.html#which-sectors-beat-the-sp-500-most-often",
+    "href": "sector-rotation.html#which-sectors-beat-the-sp-500-most-often",
+    "title": "Sectors vs the S&P 500",
+    "section": "Which sectors beat the S&P 500 most often?",
+    "text": "Which sectors beat the S&P 500 most often?\nShare of rolling windows in which each sector fund beat the S&P 500, each in its own currency, by holding period."
+  },
+  {
+    "objectID": "sector-rotation.html#each-sector-relative-to-the-sp-500",
+    "href": "sector-rotation.html#each-sector-relative-to-the-sp-500",
+    "title": "Sectors vs the S&P 500",
+    "section": "Each sector relative to the S&P 500",
+    "text": "Each sector relative to the S&P 500\nSector fund divided by the S&P 500 total return, each in its own currency, 100 at the fund’s first month. Rising means beating the S&P 500. Click names in the legend to show or hide them."
+  },
+  {
+    "objectID": "sector-rotation.html#did-any-rule-without-hindsight-beat-the-sp-500",
+    "href": "sector-rotation.html#did-any-rule-without-hindsight-beat-the-sp-500",
+    "title": "Sectors vs the S&P 500",
+    "section": "Did any rule without hindsight beat the S&P 500?",
+    "text": "Did any rule without hindsight beat the S&P 500?\nBuy the 4 best (momentum) or 4 worst (reversal) sectors over the past lookback years and hold them; median result vs the S&P 500 per year, all rolling monthly starts.\n\n\n\n\n\n\n\n\n\n\n\nRule\nLookback (years)\nHold 1y\nHold 2y\nHold 3y\nHold 5y\n\n\n\n\nPast losers\n1\n-2.6\n-2.4\n-4.2\n-4.3\n\n\nPast losers\n2\n-2.5\n-2.7\n-4.4\n-4.2\n\n\nPast losers\n3\n-3.4\n-4.4\n-5\n-4.6\n\n\nPast losers\n5\n-3.8\n-4.2\n-2.8\n-2.7\n\n\nPast winners\n1\n-2.4\n-3.2\n-2.3\n-2.6\n\n\nPast winners\n2\n-2.5\n-2.4\n-1.6\n-2\n\n\nPast winners\n3\n-1.2\n-1.3\n-0.9\n-1.6\n\n\nPast winners\n5\n-1.3\n-2\n-2.1\n-2.4"
+  },
+  {
+    "objectID": "sector-rotation.html#best-mix-per-period-with-hindsight",
+    "href": "sector-rotation.html#best-mix-per-period-with-hindsight",
+    "title": "Sectors vs the S&P 500",
+    "section": "Best mix per period, with hindsight",
+    "text": "Best mix per period, with hindsight\n\n\n\n\n\n\n\n\n\n\nPeriod\nS&P 500 %/yr\nBest mix %/yr\nBest mix (weights)\nDollar vs euro %/yr\n\n\n\n\n2000–2002\n-14.5\n-3.3\nUS Financials 25%; US Cons. Staples 25%; US Energy 25%; US Health Care 25%\n-1.4\n\n\n2003–2005\n14.4\n28.8\nUS Energy 25%; EU Basic Resources 25%; EU Construction & Materials 25%; EU Financial Services 25%\n-3.8\n\n\n2006–2008\n-8.4\n1.7\nUS Cons. Staples 25%; EU Utilities 25%; US Utilities 25%; EU Chemicals 25%\n-5.4\n\n\n2009–2011\n14.1\n22.8\nEU Personal & Household Goods 25%; US Cons. Discretionary 25%; EU Basic Resources 25%; US Technology 25%\n2.5\n\n\n2012–2014\n20.4\n27.3\nEU Autos & Parts 25%; US Health Care 25%; EU Insurance 25%; US Financials 25%\n2.1\n\n\n2015–2017\n11.4\n14.8\nUS Technology 25%; EU Construction & Materials 25%; EU Technology 25%; US Financials 25%\n0.4\n\n\n2018–2020\n14.2\n19\nUS Technology 25%; US Cons. Discretionary 25%; EU Utilities 25%; US Health Care 25%\n-0.8\n\n\n2021–2023\n10\n23.6\nUS Energy 25%; EU Banks 25%; EU Oil & Gas 25%; EU Media 25%\n3.6\n\n\n2024–2026 (part)\n17.4\n25.2\nEU Banks 25%; US Technology 25%; EU Oil & Gas 25%; EU Utilities 25%\n0.5\n\n\n\nThe last column is what the dollar gained or lost against the euro: a euro investor got it on top of the S&P 500 and US sector returns. It is in no comparison on this page."
+  },
+  {
+    "objectID": "sector-rotation.html#limits",
+    "href": "sector-rotation.html#limits",
+    "title": "Sectors vs the S&P 500",
+    "section": "Limits",
+    "text": "Limits\n\nHindsight. The prize assumes you knew the winners; no rule tested here captured it.\nFunds, not indices. Fees are included; taxes and trading costs are not.\nEurope from 2002 only, and the S&P 500 had an unusually strong run since 2010.\nCurrency left out since 24 December 2026; earlier versions of this page were in euros. British, Swiss and Nordic shares inside the European funds are measured in euros.\nPersonal analysis, not financial advice. Data: Yahoo Finance, iShares, ECB."
+  },
+  {
+    "objectID": "top20.html",
+    "href": "top20.html",
+    "title": "Top 20 stock screen",
+    "section": "",
+    "text": "Closing prices of 23 Dec 2026. A snapshot: this page changes only when the screen is rerun, not every week.\n237 large stocks in cybersecurity, chips and AI hardware, robotics, health care, European banks, European wealth managers and brokers, and European defence, put through 14 checks on price trend, financial strength, analyst views and expected growth. 37 pass all 14. These are the best 20 by score, with at most 5 from one sector in one market, 2 US chip names and 3 US cybersecurity names. It is a list to research further, not a list to buy.\nEuropean banks and defence joined on 24 December 2026. The 5-name limit and returns in each share’s own currency started the same day. The narrower limits on US chips and US cybersecurity came on 25 December 2026 and changed three names (CrowdStrike, McKesson and Exosens in; Broadcom, Monolithic Power and Texas Instruments out). European wealth managers and brokers joined the same day; none of the 21 passes. A data error at Exosens was corrected too, which moved it from 20th to 13th; the 20 names stayed the same. Since 26 December 2026, names the author cannot buy take no place: Piraeus Bank and Bank of Ireland left, ABN AMRO and Danske Bank came in. Places are not comparable with earlier versions of this page."
+  },
+  {
+    "objectID": "top20.html#the-list",
+    "href": "top20.html#the-list",
+    "title": "Top 20 stock screen",
+    "section": "The list",
+    "text": "The list\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n#\nTicker\nName\nSector\nScore\nQuality\nFrom 1y high\n1 year\nYear before\nCurrency vs euro, 1 year\nBuy ratings\nGap to target\nRevenue next FY\nEPS next FY\nP/E next FY\n\n\n\n\n1\nANET\nArista Networks\nChips and AI\n82\nstrong\n0%\n+77%\n+16%\n+10%\n100%\n+8%\n+40%\n+39%\n38\n\n\n2\nAMD\nAdvanced Micro Devices\nChips and AI\n75\nstrong\n-25%\n+127%\n+72%\n+10%\n87%\n+32%\n+84%\n+118%\n28\n\n\n3\nEUROB.AT\nEurobank\nEuropean banks\n72\nstrong\n-9%\n+35%\n+69%\n–\n87%\n+21%\n+11%\n+18%\n9\n\n\n4\nARGX.BR\nargenx\nHealth care\n69\nstrong\n-3%\n+50%\n+21%\n–\n87%\n+10%\n+27%\n+35%\n30\n\n\n5\nUCG\nUniCredit\nEuropean banks\n68\nadequate\n-5%\n+25%\n+96%\n–\n74%\n+23%\n+56%\n+20%\n9\n\n\n6\nLLY\nEli Lilly\nHealth care\n66\nadequate\n-8%\n+25%\n+36%\n+10%\n81%\n+15%\n+17%\n+43%\n26\n\n\n7\nETE.AT\nNational Bank of Greece\nEuropean banks\n64\nadequate\n-14%\n+19%\n+87%\n–\n87%\n+28%\n+10%\n+18%\n9\n\n\n8\nUCB.BR\nUCB\nHealth care\n61\nstrong\n-4%\n+25%\n+27%\n–\n79%\n+9%\n+12%\n+14%\n19\n\n\n9\nIDR.MC\nIndra Sistemas\nEuropean defence\n61\nstrong\n0%\n+48%\n+192%\n–\n69%\n+8%\n+13%\n+15%\n21\n\n\n10\nDXCM\nDexCom\nHealth care\n60\nstrong\n-13%\n+20%\n-16%\n+10%\n83%\n+21%\n+10%\n+16%\n26\n\n\n11\nRR.L\nRolls-Royce Holdings\nEuropean defence\n60\nadequate\n-5%\n+29%\n+102%\n+4%\n90%\n+17%\n+11%\n+16%\n29\n\n\n12\nEXENS.PA\nExosens\nEuropean defence\n59\nadequate\n-7%\n+46%\n+149%\n–\n80%\n+5%\n+14%\n+28%\n28\n\n\n13\nCRWD\nCrowdStrike\nCyber\n59\nadequate\n-8%\n+115%\n+32%\n+10%\n80%\n0%\n+24%\n+29%\n155\n\n\n14\n6861.T\nKeyence\nRobotics\n56\nadequate\n-13%\n+33%\n-9%\n+7%\n81%\n+28%\n+11%\n+10%\n28\n\n\n15\nABN.AS\nABN AMRO Bank\nEuropean banks\n55\nadequate\n-13%\n+36%\n+116%\n–\n75%\n+24%\n+7%\n+15%\n10\n\n\n16\nREGN\nRegeneron\nHealth care\n54\nstrong\n-2%\n+34%\n+10%\n+10%\n69%\n0%\n+8%\n+7%\n17\n\n\n17\nDANSKE.CO\nDanske Bank\nEuropean banks\n54\nadequate\n-4%\n+27%\n+68%\n0%\n75%\n+15%\n+6%\n+11%\n11\n\n\n18\nAUTO.OL\nAutoStore\nRobotics\n54\nadequate\n-1%\n+62%\n-2%\n+12%\n73%\n+14%\n+12%\n+15%\n26\n\n\n19\nGMAB.CO\nGenmab\nHealth care\n54\nadequate\n-12%\n+74%\n+43%\n0%\n82%\n+18%\n+21%\n+32%\n33\n\n\n20\nMCK\nMcKesson\nHealth care\n53\nadequate\n-2%\n+32%\n+44%\n+10%\n81%\n+8%\n+7%\n+14%\n21\n\n\n\n\nReturns include dividends and are in each share’s own currency; the next column shows what that currency did against the euro, which is not part of the score. Gap to target: analysts’ mean price target against the last close. FY: fiscal year; next-year figures are analyst estimates.\nScored high enough, but the limit for their group was already full: Broadcom (US chips, number 5 by score), Monolithic Power Systems (US chips, number 8 by score), Texas Instruments (US chips, number 11 by score).\nScored high enough, but not available to the author: Piraeus Bank (number 3 by score), Bank of Ireland Group (number 19 by score).\nPassed all checks but scored lower, best first: Celltrion, Edwards Lifesciences, NXP Semiconductors, Parker-Hannifin, Emerson Electric, Straumann, Sanofi, Vertex Pharmaceuticals, AbbVie, Airbus, Thermo Fisher Scientific, Danaher."
+  },
+  {
+    "objectID": "top20.html#what-drives-each-score",
+    "href": "top20.html#what-drives-each-score",
+    "title": "Top 20 stock screen",
+    "section": "What drives each score",
+    "text": "What drives each score\nThe score is the average of four parts. Each part ranks the stock against all stocks in the screen (100 = best, 50 = middle)."
+  },
+  {
+    "objectID": "top20.html#highs-and-lows-by-sector",
+    "href": "top20.html#highs-and-lows-by-sector",
+    "title": "Top 20 stock screen",
+    "section": "Highs and lows by sector",
+    "text": "Highs and lows by sector\nAll stocks in the screen, not only the top 20. New highs and lows: closes at a 1-year high or low in the last 5 sessions.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSector\nStocks\nNew highs\nNew lows\nWithin 10% of high\nOver 25% below\nAbove 200-day average\nMiddle stock, 1 year\nMiddle stock, gap to target\nPass\nIn top 20\n\n\n\n\nCyber\n12\n7\n0\n100%\n0%\n100%\n+122%\n-10%\n1\n1\n\n\nChips and AI hardware\n41\n1\n0\n2%\n78%\n15%\n+35%\n+58%\n6\n2\n\n\nRobotics\n21\n1\n0\n19%\n48%\n38%\n+14%\n+26%\n4\n2\n\n\nHealth care\n56\n5\n0\n57%\n12%\n77%\n+16%\n+11%\n15\n7\n\n\nEuropean banks\n61\n1\n0\n36%\n0%\n67%\n+20%\n+19%\n7\n5\n\n\nWealth and brokers\n21\n1\n0\n29%\n29%\n48%\n+7%\n+23%\n0\n0\n\n\nEuropean defence\n25\n5\n0\n64%\n20%\n80%\n+26%\n+8%\n4\n3\n\n\nAll sectors\n237\n21\n0\n39%\n25%\n59%\n+21%\n+17%\n37\n20\n\n\n\n\nReturns are in each share’s own currency. For comparison, the S&P 500 returned +7% in dollars over 1 year and +26% over 2 years. The dollar moved +10% against the euro over the year; a euro investor in US shares got that on top."
+  },
+  {
+    "objectID": "top20.html#further-out-and-what-to-watch",
+    "href": "top20.html#further-out-and-what-to-watch",
+    "title": "Top 20 stock screen",
+    "section": "Further out, and what to watch",
+    "text": "Further out, and what to watch\nCompany targets and analyst forecasts, collected by hand, with the main source linked where there is one. Forecasts, not facts.\n\nArista Networks. Company guides 2027 revenue to about USD 18.5 bn (+38-40%) with an operating margin near 49%. That already passes its old 2029 goal of USD 16 bn. Revenue from a new product line (scale-up Ethernet) is expected from 2028. Watch: Growth leans on AI spending by a few very large cloud customers. At a record high and about 38x next year’s earnings. Source: TIKR, Quartr.\nAdvanced Micro Devices. Company expects 2027 revenue to grow more than 80%. Its 2025 plan was 35%+ a year and more than USD 20 of EPS within three to five years; management says it is ahead of that. Watch: The 80% is already in analysts’ numbers, so there is little room for a miss. Chip, memory and packaging supply caps 2027 growth. 25% below its high, the limit for this list. Source: Motley Fool, TIKR.\nEurobank. Company plan for 2028: return on tangible equity of about 17%, with EPS up about 10% a year. It already expects more than that for 2026. Watch: Higher ECB rates lifted its interest income this year, so a cut would hurt. About half of its profit comes from outside Greece. A new three-year plan is due in February. Source: Quartr.\nargenx. Company goal for 2030: 10 approved uses, 50,000 patients (19,000 in early 2026) and five drugs in late-stage trials. Up to five launches in 2027. Watch: Almost all revenue comes from one drug, Vyvgart. Source: SEC filing (6-K).\nUniCredit. Company targets for 2028: net profit well above EUR 13 bn without Commerzbank, and EPS well above EUR 10 with it. Watch: Next year’s revenue jump is mostly the takeover of Commerzbank (about 46% held after the offer), not growth of its own. Putting the two banks together is the main risk. Source: Quartr.\nEli Lilly. Analysts expect about USD 107 bn of revenue in 2027, after USD 91-92 bn guided for 2026. One broker (Leerink) models +15% a year in revenue and +20% in EPS through 2030. Watch: Nearly 80% of revenue is the diabetes and obesity franchise. The US Medicare pilot behind part of the 2026 growth runs 18 months from July 2026. Source: Yahoo Finance (Leerink).\nNational Bank of Greece. Company targets for 2028: return on tangible equity of about 17% and EPS above EUR 1.70, against more than EUR 1.40 guided for 2026. Watch: It holds more capital than it needs (CET1 17.5%) and plans to go below 16% by the end of 2028. Moves almost in step with Eurobank, the other Greek bank here. Source: Quartr.\nUCB. Company sees peak sales of at least EUR 7 bn for Bimzelx alone, with US patent cover to 2035 and Europe to 2036. Watch: Depends on Bimzelx: the shares fell more than 8% on one day in July when its sales came in a little light. Source: UCB.\nIndra Sistemas. Company targets for 2030: more than EUR 12 bn of revenue and EUR 1.5 bn of operating profit, against more than EUR 7 bn and EUR 0.7 bn guided for 2026. Watch: At a record high, after almost tripling the year before. Part of the 2026 growth was bought (the satellite companies Hispasat and Hisdesat), and the chairman changed in April 2026. Source: Indra (EuropaWire).\nDexCom. Company targets to 2030: revenue up more than 10% every year and an operating margin of 29-30%, against about 24% guided for 2026. Watch: Growth outside the US slowed to 5% in the third quarter. The company’s own plan assumes competitive bidding in the US from 2028. The shares fell 16% in the year before. Source: SEC filing (8-K).\nRolls-Royce Holdings. Company targets for 2028: operating profit of GBP 4.9-5.2 bn and free cash flow of GBP 5.0-5.3 bn. It guides GBP 4.7-4.9 bn of profit for 2026 already, and will review the targets on 25 February 2027. Watch: Income follows the hours its engines fly, which are at the low end of this year’s guidance. About 29x next year’s earnings. Source: Hargreaves Lansdown.\nExosens. Company mid-term goal (February 2026): organic revenue growth of up to the mid-teens a year and adjusted operating profit (EBITDA) growing more than 15% a year. No dated 3-year figure found. Watch: Night-vision tubes make up about 69% of sales, mostly for armies. 2026 guidance was raised twice; the 2027 guidance is due on 22 February 2027. Gross margin slipped to 48.6% in the third quarter from 52.1%. Only 10 analysts, the minimum for this list. Source: Exosens (Euronext).\nCrowdStrike. Company expects net new recurring revenue to grow at least 20% in fiscal 2028, before Zscaler. That all-stock deal (USD 43.9 bn) should close in the second half of fiscal 2028. Watch: Integration and approval risk on a very large deal paid in shares. Barely profitable on GAAP, about 154x next year’s earnings, and level with the mean target. Source: SEC filing (425), Quartr.\nKeyence. The company gives no sales or profit forecast. Analysts expect about +11% revenue in the year to March 2028. No 3-year figure found. Watch: All of the 2-year gain came in the last 12 months (-9% the year before). Tokyo trades in lots of 100 shares. Source: Yahoo Finance.\nABN AMRO Bank. Company targets for 2028: return on equity of at least 12%, income above EUR 10 bn and costs below 55% of income. Return on equity was 12.5% in the first nine months of 2026, and new targets are due with the Q4 results. Watch: Next year’s revenue growth (7%, against this list’s 5% line) is partly bought: the bank NIBC counts for five months in 2026 and for all of 2027. The company expects costs to start 2027 higher because of NIBC and IT spending. Source: ABN AMRO, Quartr.\nRegeneron. Analysts saw EPS of about USD 61 in 2028 (March 2026 figures, before the recent upgrades). The US patent on Dupixent’s active ingredient ends in March 2031. Watch: 2026 includes a one-time USD 1 bn payment from Sanofi, so 2027 will look weaker next to it. The price is level with the mean target. Source: TIKR, Quartr.\nDanske Bank. Company targets for 2028: return on equity above 14.5% (14.3% in the first nine months of 2026), costs of at most 43% of income and income of about DKK 63 bn. Watch: Revenue is expected to grow only 6% next year, just above this list’s 5% line, and the consensus the bank collects itself has EPS up 9%, not 11%. Trading income fell 37% in the first nine months of 2026. Source: Danske Bank.\nAutoStore. Order backlog of USD 582 m covers about nine months of sales; 2026 revenue guided to about USD 750 m. No 3-year figure found. Watch: Revenue fell 10% in 2025, so 2026 is partly a rebound. Higher raw-material costs hit Q4. Only 11 analysts. Source: Quartr.\nGenmab. Company sees peak sales above USD 3 bn for Epkinly and above USD 2 bn for Rina-S, with up to three launches in 2027. Darzalex sales, its main royalty, are seen at USD 20.3 bn in 2030 (14.4 in 2025). Watch: The weakest quality score here. EPS is expected to fall 23% in 2026 on launch and deal costs before recovering. Source: Quartr.\nMcKesson. Company’s long-term target: adjusted EPS up 13-16% a year. The medical-supplies unit is being split off. Watch: Very thin margins (operating margin under 2%) and negative book equity after buybacks. Source: McKesson."
+  },
+  {
+    "objectID": "top20.html#the-14-checks",
+    "href": "top20.html#the-14-checks",
+    "title": "Top 20 stock screen",
+    "section": "The 14 checks",
+    "text": "The 14 checks\n\nTrend: above the 200-day average; that average rising over 3 months; up over 1 year; up over 2 years (own currency); within 25% of the 1-year closing high.\nFinancial strength: own quality rating strong or adequate; profit and free cash flow positive; net debt under 3 times EBITDA. For banks, where cash flow and net debt say little: profit positive, and a core capital ratio (CET1) of at least 13% or 2 points above what the regulator asks. Wealth managers and brokers follow the banks; those without a published CET1 ratio keep the net debt check.\nAnalysts: at least 10 analysts; at least 60% buy ratings; mean target above the price; next-year EPS not cut by more than 3% in 90 days.\nOutlook: revenue growing this fiscal year and at least 5% next year; EPS growing at least 5% next year.\n\nThe list then takes the best scores, with at most 5 names from one sector in one market (5 of 20 is a quarter of an equally weighted list). Inside US tech, at most 2 names may be chips and 3 cybersecurity; chips in all markets together stop at 5.\nA stock must pass all of them. Several sit right on a cut-off, so a small change in one figure can move a name in or out."
+  },
+  {
+    "objectID": "top20.html#limits",
+    "href": "top20.html#limits",
+    "title": "Top 20 stock screen",
+    "section": "Limits",
+    "text": "Limits\n\n2 of the 5 banks are Greek (Eurobank, National Bank of Greece). Their shares move almost together, so they are closer to one idea than to separate ones.\nTakeovers can flatter growth: next year’s revenue jump at UniCredit is mostly Commerzbank. Its EPS growth is probably too high as well: the consensus UniCredit collects itself has about 10% for 2027.\nTrend screens gave no reliable edge in our own test: +0.45 percentage points over the next 35 trading days, too small to tell from chance. The full 14-check rule, tested on large US-listed stocks from 2013 to 2026, showed no reliable edge either: 3.8 points a year more than the S&P 500 in dollars, not enough to rule out chance, and only 1.1 points more than stocks with the same sector mix.\nThe two bank checks and the limits per sector and theme are new and have not been tested on past data.\nPicked from today’s largest names in seven sectors, so past winners are over-represented and other sectors are missing.\nBuy ratings lean positive: across the whole screen, the middle stock has 71% buys.\nEstimates change, most of all around quarterly results.\nPersonal analysis, not financial advice. Data: Yahoo Finance, company reports and the linked sources."
+  },
+  {
+    "objectID": "sector-breadth.html",
+    "href": "sector-breadth.html",
+    "title": "Sector breadth",
+    "section": "",
+    "text": "Weekly, January 2020 to the week ending 18 Dec 2026. Net = % of a sector’s members with a new 52-week high during the week minus % with a new low. Today’s index members only."
+  },
+  {
+    "objectID": "sector-breadth.html#where-each-sector-stands-now",
+    "href": "sector-breadth.html#where-each-sector-stands-now",
+    "title": "Sector breadth",
+    "section": "Where each sector stands now",
+    "text": "Where each sector stands now\nAverages of the last 4 weeks. Percentile: today’s 4-week net among all weeks since 2020 (100 = broadest). Relative: sector fund vs S&P 500 total return, each in its own currency (US in dollars, Europe in euros), so the exchange rate is left out.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMarket\nSector\nMembers\nNew highs %\nNew lows %\nNet\nPercentile\nH-L line 13w\nvs S&P 13w %\nvs S&P 52w %\n\n\n\n\nUS\nHealth Care\n59\n+10.6\n+0.4\n+10.2\n58\n+242.4\n+10.9\n+8.1\n\n\nUS\nCommunication\n22\n+9.1\n+2.3\n+6.8\n49\n-86.4\n+7.8\n-8.4\n\n\nUS\nUtilities\n30\n+8.3\n+1.7\n+6.7\n51\n-6.7\n+10.0\n-4.1\n\n\nUS\nCons. Staples\n33\n+9.4\n+3.1\n+6.2\n48\n+128.1\n+13.2\n+7.6\n\n\nUS\nTechnology\n76\n+6.9\n+1.3\n+5.6\n32\n+87.6\n-7.2\n+8.2\n\n\nUS\nReal Estate\n30\n+4.2\n+0.8\n+3.3\n44\n-10.0\n+9.7\n+5.2\n\n\nUS\nIndustrials\n83\n+4.7\n+1.9\n+2.8\n22\n+16.2\n+2.4\n-0.3\n\n\nUS\nCons. Discretionary\n48\n+6.3\n+5.2\n+1.0\n22\n-22.9\n+11.0\n-9.9\n\n\nUS\nMaterials\n24\n+2.1\n+2.1\n+0.0\n24\n+4.2\n+2.8\n+1.7\n\n\nUS\nFinancials\n77\n+5.8\n+6.8\n-1.0\n16\n+61.0\n+3.1\n-5.9\n\n\nUS\nEnergy\n21\n+0.0\n+6.0\n-6.0\n5\n+85.7\n-1.9\n+29.5\n\n\nEurope\nHealth Care\n46\n+23.9\n+0.0\n+23.9\n92\n+267.4\n+19.5\n+5.2\n\n\nEurope\nCons. Staples\n41\n+22.1\n+0.6\n+21.4\n89\n+220.7\n+14.0\n-4.8\n\n\nEurope\nUtilities\n32\n+18.8\n+1.6\n+17.2\n73\n+137.5\n+13.9\n+13.7\n\n\nEurope\nIndustrials\n135\n+12.7\n+1.9\n+10.8\n48\n+116.5\n+6.1\n-4.2\n\n\nEurope\nEnergy\n26\n+10.6\n+1.0\n+9.6\n57\n+223.1\n+1.4\n+26.6\n\n\nEurope\nCommunication\n28\n+8.9\n+1.8\n+7.1\n55\n-10.7\n+10.6\n+4.9\n\n\nEurope\nFinancials\n130\n+8.3\n+1.2\n+7.1\n30\n+125.4\n+1.1\n+2.8\n\n\nEurope\nReal Estate\n26\n+6.7\n+1.9\n+4.8\n56\n-103.8\n+9.8\n-3.0\n\n\nEurope\nTechnology\n33\n+4.7\n+0.8\n+3.9\n37\n+78.1\n+1.4\n+8.0\n\n\nEurope\nCons. Discretionary\n57\n+11.0\n+10.1\n+0.9\n33\n+15.8\n+10.2\n-9.0\n\n\nEurope\nMaterials\n46\n+10.3\n+10.3\n-0.0\n28\n+71.7\n-0.3\n+8.7"
+  },
+  {
+    "objectID": "sector-breadth.html#breadth-since-2020-sector-by-sector",
+    "href": "sector-breadth.html#breadth-since-2020-sector-by-sector",
+    "title": "Sector breadth",
+    "section": "Breadth since 2020, sector by sector",
+    "text": "Breadth since 2020, sector by sector\nEach row a sector, each column a week, coloured by the 4-week average net (blue: more new highs; red: more new lows)."
+  },
+  {
+    "objectID": "sector-breadth.html#one-sector-in-detail",
+    "href": "sector-breadth.html#one-sector-in-detail",
+    "title": "Sector breadth",
+    "section": "One sector in detail",
+    "text": "One sector in detail\nPick a sector from the menu. Top: weekly % of members at new highs (up) and new lows (down). Middle: High-Low line (running sum of weekly net). Bottom: sector fund relative to the S&P 500, each in its own currency (January 2020 = 100)."
+  },
+  {
+    "objectID": "sector-breadth.html#has-breadth-told-us-anything-about-the-next-3-months",
+    "href": "sector-breadth.html#has-breadth-told-us-anything-about-the-next-3-months",
+    "title": "Sector breadth",
+    "section": "Has breadth told us anything about the next 3 months?",
+    "text": "Has breadth told us anything about the next 3 months?\nAverage return vs the S&P 500 over the 13 weeks after the broadest fifth of weeks and after the weakest fifth, per sector (own currencies).\n\nEurope (STOXX 600): -3.2% after strong breadth, +0.9% after weak breadth; weak beat strong in 11 of 11 sectors.\nUS (S&P 500): -1.2% after strong breadth, -0.2% after weak breadth; weak beat strong in 7 of 11 sectors."
+  },
+  {
+    "objectID": "sector-breadth.html#limits",
+    "href": "sector-breadth.html#limits",
+    "title": "Sector breadth",
+    "section": "Limits",
+    "text": "Limits\n\nToday’s members only. Stocks that left the index (mostly weak ones) are missing, so past new lows are understated.\nSmall sectors are noisy: one stock is about 5 points of net in US Energy (21 members).\nOverlapping 13-week windows and 7 years of data: tendencies, not proof.\nCurrency left out of the comparison with the S&P 500 since 24 December 2026; earlier versions of this page were in euros.\nContext only, never a buy or sell signal on its own. Personal analysis, not financial advice. Data: Yahoo Finance, ECB."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Overview",
+    "section": "",
+    "text": "Data up to 24 Dec 2026. Updated automatically every week."
+  },
+  {
+    "objectID": "index.html#performance-over-the-last-year",
+    "href": "index.html#performance-over-the-last-year",
+    "title": "Overview",
+    "section": "Performance over the last year",
+    "text": "Performance over the last year\nAll series rebased to 100 at the start of the window, so different prices can be compared directly."
+  },
+  {
+    "objectID": "index.html#returns",
+    "href": "index.html#returns",
+    "title": "Overview",
+    "section": "Returns",
+    "text": "Returns\n\n\n\n\n\n\n\n \n1M\n3M\nYTD\n1Y\n3Y\n\n\n\n\nCRWD\n+23.1%\n-0.0%\n+121.6%\n+117.7%\n+306.3%\n\n\nCSPX.L\n+3.4%\n-3.3%\n+8.3%\n+8.1%\n+60.6%"
+  },
+  {
+    "objectID": "index.html#drawdown-from-peak",
+    "href": "index.html#drawdown-from-peak",
+    "title": "Overview",
+    "section": "Drawdown from peak",
+    "text": "Drawdown from peak\nHow far each series currently sits below its highest point in the window."
+  }
+]
